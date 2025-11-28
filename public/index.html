@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Voice Bot</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      margin: 0;
+      background-color: #f0f0f0;
+    }
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+      margin: 10px;
+      cursor: pointer;
+    }
+    #output {
+      margin-top: 20px;
+      padding: 10px;
+      border: 1px solid #ccc;
+      width: 80%;
+      max-width: 400px;
+      min-height: 50px;
+      background-color: white;
+    }
+  </style>
+</head>
+<body>
+  <h1>Voice Bot</h1>
+  <button id="start-btn">Start Voice Interaction</button>
+  <button id="stop-btn" disabled>Stop</button>
+  <div id="output"></div>
+  <script src="script.js"></script>
+</body>
+</html>
